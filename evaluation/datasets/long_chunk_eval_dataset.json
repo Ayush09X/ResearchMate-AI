@@ -1,0 +1,60 @@
+{
+  "name": "ResearchMate AI Long-Document Chunking Evaluation Dataset",
+  "license": "MIT (Original synthetic 6-page academic document created for chunk-size ablation)",
+  "paper": {
+    "paper_id": "paper_long_eval_2024",
+    "filename": "paper_long_eval_2024.pdf",
+    "title": "Scalable Multi-Stage Retrieval and Calibration for Long-Form Scientific Literature",
+    "pages": 6
+  },
+  "questions": [
+    {
+      "id": "lq01",
+      "paper_id": "paper_long_eval_2024",
+      "question": "Why does standard dense retrieval struggle with identifiers like WMT-19-Bio or AdamW-8bit?",
+      "relevant_page": 1
+    },
+    {
+      "id": "lq02",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What RRF formula and smoothing constant k are attributed to Cormack et al. in Related Work?",
+      "relevant_page": 2
+    },
+    {
+      "id": "lq03",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What happens when the CrossEncoder fails to load in offline environments?",
+      "relevant_page": 3
+    },
+    {
+      "id": "lq04",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What dense similarity threshold triggers insufficient_evidence abstention?",
+      "relevant_page": 3
+    },
+    {
+      "id": "lq05",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What BM25 parameters k1 and b and hardware RAM constraints are used in the experimental setup?",
+      "relevant_page": 4
+    },
+    {
+      "id": "lq06",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What Precision@3, Recall@3, and latency did hybrid_rerank achieve in Section 5.1?",
+      "relevant_page": 5
+    },
+    {
+      "id": "lq07",
+      "paper_id": "paper_long_eval_2024",
+      "question": "Why do real-world arXiv and IEEE PDFs have lower retrieval precision than clean synthetic PDFs?",
+      "relevant_page": 5
+    },
+    {
+      "id": "lq08",
+      "paper_id": "paper_long_eval_2024",
+      "question": "What security improvements are needed before public multi-user deployment?",
+      "relevant_page": 6
+    }
+  ]
+}

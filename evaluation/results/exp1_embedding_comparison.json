@@ -1,0 +1,36 @@
+{
+  "experiment_id": "exp1_embedding_comparison",
+  "title": "Experiment 1: Embedding Model Comparison",
+  "config": {
+    "chunk_size": 512,
+    "chunk_overlap": 64,
+    "retrieval_mode": "dense",
+    "top_k": 3
+  },
+  "results": [
+    {
+      "model": "all-MiniLM-L6-v2",
+      "status": "completed",
+      "avg_pdf_extract_ms": 16.12,
+      "total_index_ms": 2085.24,
+      "total_chunks": 12,
+      "precision_at_3": 0.282,
+      "recall_at_3": 0.8462,
+      "mrr": 0.6026,
+      "avg_latency_ms": 25.56,
+      "num_queries": 13
+    },
+    {
+      "model": "BAAI/bge-small-en-v1.5",
+      "status": "completed",
+      "avg_pdf_extract_ms": 9.84,
+      "total_index_ms": 2715.91,
+      "total_chunks": 12,
+      "precision_at_3": 0.282,
+      "recall_at_3": 0.8462,
+      "mrr": 0.7179,
+      "avg_latency_ms": 34.74,
+      "num_queries": 13
+    }
+  ]
+}

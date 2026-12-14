@@ -1,0 +1,48 @@
+{
+  "experiment_id": "exp2_chunk_size_comparison",
+  "title": "Experiment 2: Chunk-Size Comparison (Long 6-Page Synthetic Benchmark)",
+  "config": {
+    "dataset": "ResearchMate AI Long-Document Chunking Evaluation Dataset",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "retrieval_mode": "hybrid",
+    "top_k": 3
+  },
+  "results": [
+    {
+      "chunk_size_tokens": 256,
+      "overlap_tokens": 32,
+      "avg_pdf_extract_ms": 28.11,
+      "total_index_ms": 1945.49,
+      "total_chunks": 14,
+      "precision_at_3": 0.4167,
+      "recall_at_3": 0.875,
+      "mrr": 0.7917,
+      "avg_latency_ms": 20.41,
+      "num_queries": 8
+    },
+    {
+      "chunk_size_tokens": 512,
+      "overlap_tokens": 64,
+      "avg_pdf_extract_ms": 11.62,
+      "total_index_ms": 345.4,
+      "total_chunks": 7,
+      "precision_at_3": 0.375,
+      "recall_at_3": 1.0,
+      "mrr": 0.7917,
+      "avg_latency_ms": 22.16,
+      "num_queries": 8
+    },
+    {
+      "chunk_size_tokens": 1024,
+      "overlap_tokens": 128,
+      "avg_pdf_extract_ms": 12.04,
+      "total_index_ms": 302.15,
+      "total_chunks": 6,
+      "precision_at_3": 0.3333,
+      "recall_at_3": 1.0,
+      "mrr": 0.8542,
+      "avg_latency_ms": 19.61,
+      "num_queries": 8
+    }
+  ]
+}

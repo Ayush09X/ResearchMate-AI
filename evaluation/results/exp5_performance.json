@@ -1,0 +1,13 @@
+{
+  "experiment_id": "exp5_performance",
+  "title": "Experiment 5: System Performance & Memory",
+  "results": [
+    {
+      "avg_pdf_extract_ms": 16.12,
+      "corpus_index_ms": 2085.24,
+      "hybrid_retrieval_latency_ms": 21.91,
+      "process_rss_mb": 847.0,
+      "llm_response_time_ms": "pending_llm_api_key"
+    }
+  ]
+}

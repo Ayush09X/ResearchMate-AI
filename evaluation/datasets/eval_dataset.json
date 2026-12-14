@@ -1,0 +1,210 @@
+{
+  "name": "ResearchMate AI Evaluation Benchmark v1",
+  "license": "MIT (Original synthetic academic benchmark papers created for reproducible offline/CPU evaluation)",
+  "splits": {
+    "dev": 5,
+    "eval": 10
+  },
+  "papers": [
+    {
+      "paper_id": "paper_rag_2024",
+      "filename": "paper_rag_2024.pdf",
+      "title": "Adaptive Hybrid Retrieval for Grounded Academic Question Answering",
+      "pages": 4
+    },
+    {
+      "paper_id": "paper_compression_2024",
+      "filename": "paper_compression_2024.pdf",
+      "title": "Low-Rank Quantized Transformers for Edge Document Classification",
+      "pages": 4
+    },
+    {
+      "paper_id": "paper_clinical_nlp_2024",
+      "filename": "paper_clinical_nlp_2024.pdf",
+      "title": "Privacy-Preserving Named Entity Recognition in Clinical Notes",
+      "pages": 4
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "split": "dev",
+      "paper_id": "paper_rag_2024",
+      "question": "Which two datasets were used to evaluate Adaptive Hybrid Retrieval?",
+      "expected_answer": "SciFact and PubMedQA.",
+      "relevant_page": 2,
+      "supporting_passage": "We evaluate our hybrid retrieval pipeline on two scientific QA benchmarks: SciFact (1,409 claims) and PubMedQA (1,000 expert-annotated biomedical questions).",
+      "difficulty": "easy",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q02",
+      "split": "dev",
+      "paper_id": "paper_rag_2024",
+      "question": "What fusion formula does the paper use to combine dense and BM25 rankings?",
+      "expected_answer": "Reciprocal Rank Fusion (RRF) with smoothing constant k=60.",
+      "relevant_page": 2,
+      "supporting_passage": "Dense FAISS cosine rankings and sparse BM25Okapi rankings are merged via Reciprocal Rank Fusion (RRF) using smoothing constant k = 60.",
+      "difficulty": "medium",
+      "category": "methodology",
+      "answer_exists": true
+    },
+    {
+      "id": "q03",
+      "split": "dev",
+      "paper_id": "paper_compression_2024",
+      "question": "What CPU inference latency did 4-bit quantized DistilBERT achieve?",
+      "expected_answer": "18.2 milliseconds per document on a quad-core CPU.",
+      "relevant_page": 3,
+      "supporting_passage": "Our 4-bit quantized DistilBERT with rank-8 LoRA adapters achieved 91.4% macro-F1 on AG News with an average CPU inference latency of 18.2 ms per document.",
+      "difficulty": "easy",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q04",
+      "split": "dev",
+      "paper_id": "paper_clinical_nlp_2024",
+      "question": "What privacy budget epsilon was used for differentially private SGD training?",
+      "expected_answer": "Epsilon = 3.0 with delta = 1e-5.",
+      "relevant_page": 2,
+      "supporting_passage": "Models are trained using DP-SGD with gradient clipping norm C = 1.0 and a privacy budget of epsilon = 3.0, delta = 1e-5.",
+      "difficulty": "easy",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q05",
+      "split": "dev",
+      "paper_id": "paper_rag_2024",
+      "question": "What stock price prediction accuracy did the model achieve on NASDAQ?",
+      "expected_answer": "Insufficient evidence in the document.",
+      "relevant_page": 0,
+      "supporting_passage": "",
+      "difficulty": "easy",
+      "category": "unanswerable",
+      "answer_exists": false
+    },
+    {
+      "id": "q06",
+      "split": "eval",
+      "paper_id": "paper_rag_2024",
+      "question": "What Precision@5 and MRR did hybrid retrieval with cross-encoder reranking achieve on SciFact?",
+      "expected_answer": "Precision@5 of 0.84 and MRR of 0.89.",
+      "relevant_page": 3,
+      "supporting_passage": "On SciFact, hybrid retrieval with cross-encoder reranking reached Precision@5 = 0.84 and MRR = 0.89, outperforming BM25 alone (MRR = 0.74).",
+      "difficulty": "medium",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q07",
+      "split": "eval",
+      "paper_id": "paper_rag_2024",
+      "question": "What are the main limitations of the Adaptive Hybrid Retrieval system?",
+      "expected_answer": "It struggles with multi-hop reasoning across numerical tables and does not support scanned PDFs without OCR.",
+      "relevant_page": 4,
+      "supporting_passage": "Key limitations include degraded accuracy on multi-hop numerical tables and inability to process scanned image-only PDFs without an OCR preprocessing stage.",
+      "difficulty": "medium",
+      "category": "cross_section",
+      "answer_exists": true
+    },
+    {
+      "id": "q08",
+      "split": "eval",
+      "paper_id": "paper_rag_2024",
+      "question": "Why did the authors choose 512-token chunks as their default chunk size?",
+      "expected_answer": "512-token chunks balanced semantic completeness and retrieval precision without diluting cosine similarity.",
+      "relevant_page": 2,
+      "supporting_passage": "We select 512-token chunks with 64-token overlap because 256-token chunks fragment multi-sentence proofs while 1024-token chunks dilute cosine similarity.",
+      "difficulty": "medium",
+      "category": "methodology",
+      "answer_exists": true
+    },
+    {
+      "id": "q09",
+      "split": "eval",
+      "paper_id": "paper_compression_2024",
+      "question": "Which two datasets were used to benchmark edge document classification?",
+      "expected_answer": "AG News and ArXiv-10.",
+      "relevant_page": 2,
+      "supporting_passage": "Experiments are conducted on AG News (120,000 training articles) and ArXiv-10 (30,000 computer science abstracts across 10 categories).",
+      "difficulty": "easy",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q10",
+      "split": "eval",
+      "paper_id": "paper_compression_2024",
+      "question": "What limitation occurs when document length exceeds 1024 tokens?",
+      "expected_answer": "Self-attention memory grows quadratically and truncated tail sections reduce recall.",
+      "relevant_page": 4,
+      "supporting_passage": "A primary limitation is that sequences exceeding 1024 tokens suffer quadratic attention memory growth, forcing truncation of tail sections.",
+      "difficulty": "medium",
+      "category": "cross_section",
+      "answer_exists": true
+    },
+    {
+      "id": "q11",
+      "split": "eval",
+      "paper_id": "paper_clinical_nlp_2024",
+      "question": "How does BioClinicalBERT compare to BiLSTM-CRF under differential privacy on i2b2-2010?",
+      "expected_answer": "BioClinicalBERT achieved 87.6% F1 compared to 79.2% F1 for BiLSTM-CRF at epsilon=3.0.",
+      "relevant_page": 3,
+      "supporting_passage": "At epsilon = 3.0 on i2b2-2010, BioClinicalBERT reaches 87.6% micro-F1 whereas BiLSTM-CRF reaches 79.2% micro-F1.",
+      "difficulty": "medium",
+      "category": "comparison",
+      "answer_exists": true
+    },
+    {
+      "id": "q12",
+      "split": "eval",
+      "paper_id": "paper_clinical_nlp_2024",
+      "question": "What future research direction is proposed to handle rare disease abbreviations?",
+      "expected_answer": "Synthetic electronic health record (EHR) augmentation and domain-specific abbreviation dictionaries.",
+      "relevant_page": 4,
+      "supporting_passage": "Future work will explore synthetic EHR data augmentation and curated abbreviation normalization to improve recall on rare clinical entities.",
+      "difficulty": "medium",
+      "category": "cross_section",
+      "answer_exists": true
+    },
+    {
+      "id": "q13",
+      "split": "eval",
+      "paper_id": "paper_clinical_nlp_2024",
+      "question": "What is the main problem solved by the Privacy-Preserving NER paper?",
+      "expected_answer": "Extracting medical entities from clinical notes without leaking sensitive patient identifiers from model weights.",
+      "relevant_page": 1,
+      "supporting_passage": "This paper addresses the challenge of extracting clinical entities (problems, treatments, tests) from hospital notes while preventing training data memorization.",
+      "difficulty": "easy",
+      "category": "factual",
+      "answer_exists": true
+    },
+    {
+      "id": "q14",
+      "split": "eval",
+      "paper_id": "paper_compression_2024",
+      "question": "Which quantum annealing chip was used to train the LoRA adapters?",
+      "expected_answer": "Insufficient evidence in the document.",
+      "relevant_page": 0,
+      "supporting_passage": "",
+      "difficulty": "easy",
+      "category": "unanswerable",
+      "answer_exists": false
+    },
+    {
+      "id": "q15",
+      "split": "eval",
+      "paper_id": "paper_rag_2024",
+      "question": "What hardware GPU cluster size was required for the experiments?",
+      "expected_answer": "Experiments ran on a single NVIDIA T4 GPU and an 8-core CPU.",
+      "relevant_page": 2,
+      "supporting_passage": "All indexing and retrieval benchmarks were executed on an 8-core CPU with 16 GB RAM and a single NVIDIA T4 GPU for baseline latency checks.",
+      "difficulty": "hard",
+      "category": "factual",
+      "answer_exists": true
+    }
+  ]
+}

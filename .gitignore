@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+.npmrc
+*.log
+*.local
+*.bak
+*.tmp
+
+# App Runtime Data & Uploaded PDFs
+backend/data/
+/data/
+*.faiss
+uploads/
+*.pdf
+!/sample_data/paper_rag_2024.pdf
+!/sample_data/paper_compression_2024.pdf
+!/sample_data/paper_clinical_nlp_2024.pdf
+!/sample_data/paper_long_eval_2024.pdf
+
+# Model Caches
+.cache/
+huggingface/
+torch/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+
+# Local tooling and working notes
+.codex/
+.agents/
+.claude/
+.cursor/
+AGENTS.md
+CLAUDE.md
+/notes/
+/private/
+/docs/private/
+*.private.md
+*.local.md
+
+# Superseded guides
+/SETUP_GUIDE.md
+docs/INTERVIEW_GUIDE.md
+CONTRIBUTING.md
+docs/architecture.md
+docs/experiments.md

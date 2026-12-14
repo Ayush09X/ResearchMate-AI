@@ -1,0 +1,43 @@
+{
+  "experiment_id": "exp3_retrieval_strategy",
+  "title": "Experiment 3: Retrieval Strategy Comparison",
+  "config": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "chunk_size": 512,
+    "top_k": 3
+  },
+  "results": [
+    {
+      "retrieval_mode": "dense",
+      "precision_at_3": 0.282,
+      "recall_at_3": 0.8462,
+      "mrr": 0.6026,
+      "avg_latency_ms": 20.35,
+      "num_queries": 13
+    },
+    {
+      "retrieval_mode": "bm25",
+      "precision_at_3": 0.282,
+      "recall_at_3": 0.8462,
+      "mrr": 0.8077,
+      "avg_latency_ms": 4.25,
+      "num_queries": 13
+    },
+    {
+      "retrieval_mode": "hybrid",
+      "precision_at_3": 0.282,
+      "recall_at_3": 0.8462,
+      "mrr": 0.6923,
+      "avg_latency_ms": 21.91,
+      "num_queries": 13
+    },
+    {
+      "retrieval_mode": "hybrid_rerank",
+      "precision_at_3": 0.3333,
+      "recall_at_3": 1.0,
+      "mrr": 0.782,
+      "avg_latency_ms": 615.87,
+      "num_queries": 13
+    }
+  ]
+}

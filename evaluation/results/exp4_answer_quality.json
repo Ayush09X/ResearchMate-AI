@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp4_answer_quality",
+  "title": "Experiment 4: Grounding, Citation & Refusal Evaluation",
+  "config": {
+    "llm_configured": false,
+    "retrieval_mode": "hybrid",
+    "top_k": 3
+  },
+  "results": [
+    {
+      "citation_hit_rate": 0.8462,
+      "context_support_overlap": 0.6201,
+      "unanswerable_detection_rate": 1.0,
+      "llm_generation_status": "pending_llm_api_key"
+    }
+  ]
+}
